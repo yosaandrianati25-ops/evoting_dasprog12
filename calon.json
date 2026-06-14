@@ -1,0 +1,20 @@
+[
+    {
+        "id": "CL001",
+        "nama": "Andi",
+        "visi": "Meningkatkan kualitas organisasi",
+        "jumlah_suara": 1
+    },
+    {
+        "id": "CL002",
+        "nama": "Siti",
+        "visi": "Mahasiswa aktif dan kreatif",
+        "jumlah_suara": 0
+    },
+    {
+        "id": "CL003",
+        "nama": "Deni",
+        "visi": "Transparansi dan inovasi",
+        "jumlah_suara": 0
+    }
+]

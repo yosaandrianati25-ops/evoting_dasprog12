@@ -1,0 +1,20 @@
+[
+    {
+        "id": "PM001",
+        "nama": "Rahman",
+        "jurusan": "TI",
+        "sudah_memilih": true
+    },
+    {
+        "id": "PM002",
+        "nama": "Ayu",
+        "jurusan": "SI",
+        "sudah_memilih": false
+    },
+    {
+        "id": "PM003",
+        "nama": "Budi",
+        "jurusan": "MI",
+        "sudah_memilih": false
+    }
+]
